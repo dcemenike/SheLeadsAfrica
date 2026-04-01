@@ -1,0 +1,372 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.logo {
+    width: 85px;
+    border: 2px solid black;
+}
+
+
+ul li {
+    display: inline-block;
+    padding: 17px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 120px;
+}
+
+.navbar a {
+    font-size: 14px;
+    text-decoration: none;
+    color: black;
+}
+
+.button {
+    background-color: #0087DB;
+    width: 140px;
+    height: 50px;
+    border-radius: 40px;
+    text-align: center;
+    align-items: center;
+}
+
+.button a {
+    text-align: center;
+    align-items: center;
+    color: #0087DB;
+    /* display: none; */
+}
+
+.appear {
+    color: blue;
+}
+
+.appear:hover {
+    display: block;
+}
+
+.button a:hover {
+    color: white;
+}
+
+#images {
+    height: 550px;
+    object-fit: cover;
+}
+
+/* .sec-one{
+    background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)) , url(https://sheleadsafrica.org/wp-content/uploads/2023/12/SLA-30-04-16-23.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 80vh;
+} */
+
+#carousel-text {
+    margin-bottom: 220px;
+    margin-right: 200px;
+}
+
+#carousel-text h2 {
+    font-size: 38px;
+    text-align: start;
+}
+
+#carousel-text a button {
+    background-color: #0087DB;
+    border: none;
+    padding: 12px 25px;
+    color: white;
+    border-radius: 20px;
+}
+
+#carousel-text a {
+    margin-right: 500px;
+}
+
+.white-div {
+    background-color: white;
+    height: 20px;
+    width: 100%;
+}
+
+.sec-two {
+    background-image: url(https://sheleadsafrica.org/wp-content/uploads/2023/11/pattern-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.parent-div {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    row-gap: 50px;
+    column-gap: 50px;
+    padding: 90px;
+    color: white;
+}
+
+.div-five a button {
+    background-color: #EEEEEE;
+    color: #1F7BC2;
+    border: none;
+    padding: 5px 25px;
+    border-radius: 20px;
+}
+
+.numbers h2 {
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 60px;
+}
+
+.sec-three-parent {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+}
+
+.sec-three-parent p {
+    background-color: #177FCD;
+    color: rgba(255, 255, 255, 0.123);
+    padding: 6px 25px;
+}
+
+.sec-three-parent p:hover {
+    color: white;
+}
+
+.sec-four {
+    margin-left: 7%;
+    margin-right: 7%;
+
+
+}
+
+.sec-four span {
+    background-color: #C0E7FF;
+    color: #4487DB;
+    padding: 0 10px;
+    width: auto;
+    border-radius: 30px;
+}
+
+.start {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.start h2 {
+    font-size: 44px;
+    font-weight: 700;
+}
+
+.start a button {
+    border: 2px solid #319EE2;
+    background-color: #0087DB;
+    padding: 8px 20px;
+    border-radius: 30px;
+    color: white;
+}
+
+.start a button:hover {
+    color: #0087DB;
+    background-color: white;
+
+
+}
+
+/* .icon-blue:{
+    position: sticky;
+    left: 200px;
+} */
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 30px;
+    gap: 30px;
+    align-items: center;
+}
+
+.blue-card {
+    background-color: #0087DB;
+}
+
+.grey-card {
+    background-color: #EEEEEE;
+}
+
+#card-info {
+    padding: 20px 40px;
+    border-radius: 30px;
+    height: 190px;
+}
+
+#card-info img {
+    width: 50px;
+}
+
+.sec-five img {
+    width: 100px;
+}
+
+.sec-five h3 {
+    color: #0087DB;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+}
+
+.sec-five {
+    background-color: #f0f0f0;
+    margin: 7%;
+    height: 180px;
+
+}
+
+.logos {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+
+
+.six-div-one {
+    margin: 7%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 100px;
+}
+
+.six-div-one img {
+    width: 350px;
+    padding-left: 50px;
+}
+
+.six-div-one h2 {
+    font-size: 45px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.six-div-one p {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.six-div-one a button {
+    background-color: black;
+    color: #177FCD;
+    border: none;
+    border-radius: 30px;
+    padding: 8px 20px;
+}
+
+#six-div-two {
+    margin-right: 100px;
+    padding-right: 200px;
+    margin-left: 0px;
+}
+
+.arti {
+    text-decoration: none;
+}
+
+.crystal {
+    margin-left: 7%;
+}
+
+.sec-seven {
+    margin: 100px 7%;
+}
+
+.sec-seven p {
+    background-color: #C0E7FF;
+    color: #1390DF;
+    width: fit-content;
+    padding: 0 20px;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+.sec-seven-div-one {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: -15px;
+}
+
+.sec-seven-div-one h2 {
+    font-size: 44px;
+    font-weight: 700;
+}
+
+.sec-seven-div-one a button {
+    border: none;
+    background-color: #0087DB;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 18px;
+}
+
+.sec-seven-div-one a button:hover {
+    background-color: white;
+    color: #0087DB;
+    border: 3px solid #0087DB;
+}
+
+.sec-seven-cards img {
+    width: 500px;
+}
+
+.sec-seven-cards {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.sec-seven-cards h5 {
+    margin-top: 10px;
+}
+
+.sec-seven-cards h5 a {
+    font-weight: 650;
+}
+
+.sec-eight{
+    height: 450px;
+    width: 100%;
+    background-color: #0087DB;
+    background-image: url(https://sheleadsafrica.org/wp-content/uploads/2023/11/pattern.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.sec-eight-div{
+    width: 500px;
+    text-align: center ;
+    margin: auto;
+    padding-top: 100px;
+}
+
+.sec-eight-div p{
+    background-color: #C0E7FF;
+    
+
+}
+
